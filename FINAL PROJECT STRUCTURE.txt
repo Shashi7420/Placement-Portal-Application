@@ -1,0 +1,25 @@
+placement_portal/
+│
+├── app.py
+├── config.py
+├── models.py
+├── forms.py (optional)
+├── requirements.txt
+│
+├── templates/
+│   ├── base.html
+│   ├── index.html
+│   ├── login.html
+│   ├── register_student.html
+│   ├── register_company.html
+│   │
+│   ├── admin/
+│   ├── student/
+│   └── company/
+│
+├── static/
+│   ├── css/
+│   └── uploads/
+│
+└── instance/
+    └── placement.db
